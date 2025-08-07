@@ -2,16 +2,16 @@ package org.example;
 
 public class Person {
     private String name;
-    private String lastname;
+    private String lastName;
 
-    public  Person(String name, String lastname) {
+    public  Person(String name, String lastName) {
        this.name = name;
-       this.lastname = lastname;
+       this.lastName = lastName;
     }
     public String getName(){
         return  name;
     }
-    public String getLastname(){
-        return lastname;
+    public String getLastName(){
+        return lastName;
     }
 }
